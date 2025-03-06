@@ -4,19 +4,6 @@ _for sample usage see the [`queryDB_examples.ipynb`](https://github.com/LKSeilin
 
 # Basic functions
 
-## Function: `get_config_dict`
-Read database config from config file and return information as python
-dict-
-
-
-### Parameters
-- **`config_path`**: Filepath of the .env file, default is './.env'
-
-
-### Return
-- python dictionary with keys HOST, UNAME, PW, DB_NAME, and BASE_PATH
-
-
 ## Function: `get_query_wrapper`
 Initialize the [NEOVEXQueryWrapper](#NEOVEXQueryWrapper) with provided criteria and return the
 instance.
