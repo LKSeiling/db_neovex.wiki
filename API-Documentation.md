@@ -169,8 +169,8 @@ Execute a query and fetch all results.
 
 
 ### Parameters
-- **`sql_query`**: Query constructed using the python sql package
-- **`str_query`**: passed directly as string
+- **`sql_query`**: Query constructed internally
+- **`str_query`**: Option to directly pass the query as a string
 
 
 ### Return
