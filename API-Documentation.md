@@ -1,6 +1,6 @@
 _for more details of the functioning of the API, see the source code at [`src/query_neovex.py`](https://github.com/LKSeiling/db_neovex/blob/funct%2Bdoc/src/query_neovex.py)_
 
-_for sample usage see the [`queryDB_examples.ipynb`](https://github.com/LKSeiling/db_neovex/blob/main/queryDB_examples.ipynb) notebook_
+_for sample usage see [API Example Usage](https://github.com/LKSeiling/db_neovex/wiki/API-Example-Usage) and the [`queryDB_examples.ipynb`](https://github.com/LKSeiling/db_neovex/blob/main/queryDB_examples.ipynb) notebook_
 
 # Basic functions
 
