@@ -93,7 +93,7 @@ NEOVEXwrapper332.execute_query()
 ```
 
 # 4. Return Settings 
-Per default, the [NEOVEXQueryWrapper](https://github.com/LKSeiling/db_neovex/wiki/API-Documentation#user-content-neovexquerywrapper) only returns the data from the `content` table, as specified in the (Structure of the NEOVEX Database)[https://github.com/LKSeiling/db_neovex/wiki/Structure-of-NEOVEX-Database]. However, you can also **adapt the configuration to include all platform- and label-specific data** in the dataframe returned by the API.
+Per default, the [NEOVEXQueryWrapper](https://github.com/LKSeiling/db_neovex/wiki/API-Documentation#user-content-neovexquerywrapper) only returns the data from the `content` table, as specified in the [Structure of the NEOVEX Database](https://github.com/LKSeiling/db_neovex/wiki/Structure-of-NEOVEX-Database). However, you can also **adapt the configuration to include all platform- and label-specific data** in the dataframe returned by the API.
 
 ## 4.1. Include platform-specific data
 
