@@ -116,7 +116,7 @@ NEOVEXwrapper42.execute_query()
 ```
 
 # 5. SQL query
-In case the API's configuration options do not meet the requirements for the query you want to run over the (NEOVEX Database)[https://github.com/LKSeiling/db_neovex/wiki/Structure-of-NEOVEX-Database], you can also **directly query the database by passing an SQL query** as a string to the API.
+In case the API's configuration options do not meet the requirements for the query you want to run over the [NEOVEX Database](https://github.com/LKSeiling/db_neovex/wiki/Structure-of-NEOVEX-Database), you can also **directly query the database by passing an SQL query** as a string to the API.
 
 ```
 own_query1 = """SELECT 
