@@ -73,8 +73,8 @@ this table holds information specific to reddit content within the database
 | id              | BIGSERIAL   | Y        | Y   | Y      | N     | id to link platform-specific information to content (permalink for RS / id for RC) |
 | author          | VARCHAR(225)| N        | N   | N      | N     | author of reddit post                               |
 | post_id         | VARCHAR(225)| N        | N   | N      | N     | id (RC)                                             |
-| link_id         | VARCHAR(225)| N        | N   | N      | N     | id of the comment which the post replied to (RC)    |
-| parent_id       | VARCHAR(225)| N        | N   | N      | N     | id of the overarching submission (RC)               |
+| link_id         | VARCHAR(225)| N        | N   | N      | N     | id of the overarching submission (RC) replied to (RC)    |
+| parent_id       | VARCHAR(225)| N        | N   | N      | N     | id of the comment which the post               |
 | searchterm      | TEXT        | N        | N   | N      | N     | searchterm used to find reddit post                 |
 | selftext        | TEXT        | N        | N   | N      | N     | body of the submission (RS)                         |
 | terms           | TEXT        | N        | N   | N      | N     | searchterm used to find reddit post (for all posts) |
