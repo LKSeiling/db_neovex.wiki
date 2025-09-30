@@ -93,7 +93,7 @@ this table holds information specific to tweets within the database
 | ref             | VARCHAR(225)| N        | N   | N      | N     | type of reference                                   |
 | refid           | VARCHAR(225)| N        | N   | N      | N     | id of the post which the tweet refers to            |
 | author_id       | BIGINT      | Y        | Y   | N      | N     | id of twitter account who published tweet           |
-| sampled         | BOOL        | N        | N   | N      | N     | another dataset (full sample from the testweeks) used for a project, not completely a subset of the current data (in the folder "0_Full_Data_Classified") |
+| sampled         | BOOL        | N        | N   | N      | N     | indicates whether the data comes exclusively from another dataset (full sample from the testweeks) used for a project, not completely a subset of the current data (in the folder "0_Full_Data_Classified”) |
 
 ---
 
